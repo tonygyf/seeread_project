@@ -29,4 +29,4 @@ pipeline.eval()
 # pipeline.predict(crops)：RGB [0,1]，N×3×384×384。
 ```
 
-这些文件用于推理参数恢复，不包含优化器、采样器或 RNG；续训与现有完整检查点评测仍使用服务器 `results/v5/reading/` 中的完整文件。See 正在训练，其最终选定权重在训练完成后再发布。
+这些文件用于推理参数恢复，不包含优化器、采样器或 RNG；续训和锁定评测使用 `results/v5/reading/` 中的完整检查点。See 权重和备份说明见[仓库 README](../../README.md#权重与-hf-备份)。
