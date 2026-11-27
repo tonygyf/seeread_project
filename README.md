@@ -14,7 +14,7 @@
 
 ## 权重与 HF 备份
 
-Git 中的 [R2/R4 增量权重](weights/reading/README.md) 可用于推理。完整训练检查点的路径和 SHA-256 见 [权重清单](weights/SHA256SUMS)。SeeRead 的 HF 备份地址待上传后补录。
+Git 中的 [R2/R4 增量权重](weights/reading/README.md) 可用于推理。完整训练检查点的路径和 SHA-256 见 [权重清单](weights/SHA256SUMS)。完整归档见 [私有 Hugging Face 仓库](https://huggingface.co/gyf111/SeeRead-Checkpoints/tree/d7ffa2955beb31493eec385e6dd327b9c74b095e)，包含 24 个权重和配套实验记录。
 
 | 优先备份 | 文件（仓库相对路径） |
 |---|---|
