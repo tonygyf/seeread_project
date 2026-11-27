@@ -10,6 +10,8 @@
 
 评测协议与复现差异见 [v5 实验记录](docs/04_v5_alignment.md)。数据和运行入口见 [数据协议](docs/02_dataset_protocol.md) 与 [目录导航](docs/01_research_design.md)。历史指标见 [SeeRead 仪表盘](http://100.88.81.10:5092/charts)。
 
+服务器上的 SwanLab 备份位于 `/home/gyf/experiment_hub/backups/seeread-swanlab-20261127/`，内含实验数据库、曲线数据、图表布局、对比指标及服务配置。用同目录的 `SHA256SUMS` 校验 `swanlab.tar.gz`。
+
 ## 权重与 HF 备份
 
 Git 中的 [R2/R4 增量权重](weights/reading/README.md) 可用于推理。完整训练检查点的路径和 SHA-256 见 [权重清单](weights/SHA256SUMS)。SeeRead 的 HF 备份地址待上传后补录。
